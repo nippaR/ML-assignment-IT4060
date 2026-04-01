@@ -1,0 +1,17 @@
+KNN Heart Disease Prediction Model
+====================================
+Best K Value: 1
+Test Accuracy: 98.54%
+ROC-AUC Score: 0.99
+CV Mean Accuracy: 99.02%
+CV Std Dev: 1.06%
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.97      1.00      0.99       102
+           1       1.00      0.97      0.99       103
+
+    accuracy                           0.99       205
+   macro avg       0.99      0.99      0.99       205
+weighted avg       0.99      0.99      0.99       205
